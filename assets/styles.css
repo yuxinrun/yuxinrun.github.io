@@ -2382,9 +2382,16 @@ html.js .work-card:not(.is-inview) .pipeline .loop-label {
   color: var(--card-accent);
 }
 .work-grid .project-card .work-foot { padding-top: 11px; font-size: 10.5px; }
-.work-grid .project-card .work-domain a { transition: color 0.3s ease; }
+.work-grid .project-card .work-domain a { position: relative; z-index: 4; transition: color 0.3s ease; }
 .work-grid .project-card:hover .work-domain a { color: color-mix(in srgb, var(--card-accent) 76%, var(--ink)); }
 .work-grid .project-card .work-go { width: 26px; height: 26px; }
+.work-grid .project-card .project-hit {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+}
+.work-grid .project-card .work-foot { position: static; z-index: auto; }
 
 .projects-note {
   margin-top: 28px;
