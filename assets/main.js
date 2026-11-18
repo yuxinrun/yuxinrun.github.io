@@ -14,23 +14,45 @@
   var LANG_KEY = 'yr-lang';
 
   var META_I18N = {
-    zh: {
-      title: '鱼心快跑 · 鱼心 | AI Agent 工程师',
-      siteName: '鱼心快跑',
-      desc: '鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。这里有他写下的 25 个站点：Agent 工程手册、工程模式手册，以及睡眠、养育、减脂与算法的生活指南。',
-      ogDesc: '鱼心快跑，Bug 追不到。25 个站点：Agent 工程手册、工程模式手册，以及睡眠、养育、减脂与算法的生活指南。',
-      twDesc: '鱼心快跑，Bug 追不到。一个专注 AI Agent 与工程效率的程序员。',
-      imageAlt: '鱼心快跑，Bug 追不到。',
-      locale: 'zh_CN'
+    home: {
+      zh: {
+        title: '鱼心快跑 · 鱼心 | AI Agent 工程师',
+        siteName: '鱼心快跑',
+        desc: '鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。25 本手写手册与 45 个公开仓库：Agent 工程、工程模式，以及睡眠、养育、减脂与算法的生活指南。',
+        ogDesc: '鱼心快跑，Bug 追不到。25 本手写手册、45 个公开仓库：Agent 工程、模式手册与生活指南。',
+        twDesc: '鱼心快跑，Bug 追不到。一个专注 AI Agent 与工程效率的程序员。',
+        imageAlt: '鱼心快跑，Bug 追不到。',
+        locale: 'zh_CN'
+      },
+      en: {
+        title: 'Yuxin Run · Yuxin | AI Agent Engineer',
+        siteName: 'Yuxin Run',
+        desc: 'Yuxin is an AI agent engineer whose motto is “Yuxin runs, bugs can’t catch up”. 25 hand-written handbooks and 45 public repositories: agent engineering, pattern guides, and life guides on sleep, parenting and fat loss.',
+        ogDesc: 'Yuxin runs, bugs can’t catch up. 25 handbooks, 45 repositories: agent engineering, patterns and life guides.',
+        twDesc: 'Yuxin runs, bugs can’t catch up. A programmer focused on AI agents and engineering efficiency.',
+        imageAlt: 'Yuxin runs, bugs can’t catch up.',
+        locale: 'en_US'
+      }
     },
-    en: {
-      title: 'Yuxin Run · Yuxin | AI Agent Engineer',
-      siteName: 'Yuxin Run',
-      desc: 'Yuxin is an AI agent engineer whose motto is “Yuxin runs, bugs can’t catch up”. 25 hand-written sites: agent engineering manuals, engineering pattern guides, and life guides on sleep, parenting, fat loss and algorithms.',
-      ogDesc: 'Yuxin runs, bugs can’t catch up. 25 sites: agent engineering manuals, pattern guides, and life guides.',
-      twDesc: 'Yuxin runs, bugs can’t catch up. A programmer focused on AI agents and engineering efficiency.',
-      imageAlt: 'Yuxin runs, bugs can’t catch up.',
-      locale: 'en_US'
+    projects: {
+      zh: {
+        title: '项目列表 · 鱼心快跑 | 45 个公开仓库',
+        siteName: '鱼心快跑',
+        desc: '鱼心在 GitHub 上的 45 个公开项目：Agent 手册、工程模式、生活指南与各种实验。按类别筛选，直接打开源码或在线手册。',
+        ogDesc: '45 个公开仓库：Agent 手册、工程模式、生活指南与实验项目。',
+        twDesc: '45 个公开仓库，按类别筛选，直接打开源码。',
+        imageAlt: '鱼心快跑，Bug 追不到。',
+        locale: 'zh_CN'
+      },
+      en: {
+        title: 'Projects · Yuxin Run | 45 public repositories',
+        siteName: 'Yuxin Run',
+        desc: '45 public repositories by Yuxin on GitHub: agent manuals, engineering patterns, life guides and experiments. Filter by category and open the code or the live handbook.',
+        ogDesc: '45 public repositories: agent manuals, pattern guides, life guides and experiments.',
+        twDesc: '45 public repositories, filterable by category, with links to the code.',
+        imageAlt: 'Yuxin runs, bugs can’t catch up.',
+        locale: 'en_US'
+      }
     }
   };
 
@@ -90,7 +112,8 @@
       el.setAttribute('alt', isEn ? el.getAttribute('data-en-alt') : el.getAttribute('data-zh-alt'));
     });
 
-    var meta = META_I18N[isEn ? 'en' : 'zh'];
+    var pageMeta = META_I18N[document.body.dataset.page === 'projects' ? 'projects' : 'home'];
+    var meta = pageMeta[isEn ? 'en' : 'zh'];
     document.title = meta.title;
     setMetaContent('meta[name="description"]', meta.desc);
     setMetaContent('meta[property="og:site_name"]', meta.siteName);
@@ -289,7 +312,14 @@
     });
   }
 
-  if ('IntersectionObserver' in window && sections.length) {
+  if (document.body.dataset.page === 'projects') {
+    navLinks.forEach(function (link) {
+      var isActive = link.getAttribute('href') === 'projects.html';
+      link.classList.toggle('is-active', isActive);
+      if (isActive) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+  } else if ('IntersectionObserver' in window && sections.length) {
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) markActive(entry.target.id);

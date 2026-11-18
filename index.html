@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>鱼心快跑 · 鱼心 | AI Agent 工程师</title>
-  <meta name="description" content="鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。这里有他写下的 25 个站点：Agent 工程手册、工程模式手册，以及睡眠、养育、减脂与算法的生活指南。">
+  <meta name="description" content="鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。25 本手写手册与 45 个公开仓库：Agent 工程、工程模式，以及睡眠、养育、减脂与算法的生活指南。">
   <meta name="author" content="鱼心">
   <meta name="theme-color" content="#F6F3EC">
   <link rel="canonical" href="https://yuxin.run/">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://yuxin.run/">
   <meta property="og:title" content="鱼心快跑 · 鱼心 | AI Agent 工程师">
-  <meta property="og:description" content="鱼心快跑，Bug 追不到。25 个站点：Agent 工程手册、工程模式手册，以及睡眠、养育、减脂与算法的生活指南。">
+  <meta property="og:description" content="鱼心快跑，Bug 追不到。25 本手写手册、45 个公开仓库：Agent 工程、模式手册与生活指南。">
   <meta property="og:image" content="https://yuxin.run/assets/img/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -63,7 +63,7 @@
     "url": "https://yuxin.run/",
     "image": "https://yuxin.run/assets/img/yuxin-run.png",
     "jobTitle": "AI Agent 工程师",
-    "description": "专注 AI Agent 与工程效率的程序员，写有《如何构建更好的 Agent》等二十五本在线手册。",
+    "description": "专注 AI Agent 与工程效率的程序员，写有《如何构建更好的 Agent》等二十五本在线手册，并在 GitHub 上维护 45 个公开项目。",
     "sameAs": ["https://yuxin.run/better-agent/", "https://github.com/yuxinrun"],
     "knowsAbout": ["AI Agents", "Context Engineering", "Harness Engineering", "MCP", "A2A", "LangGraph", "RAG", "LLM Applications", "Software Engineering"]
   }
@@ -101,6 +101,7 @@
       <nav class="nav" id="primaryNav" aria-label="主导航" data-en-label="Primary navigation">
         <a href="#about" data-en="About">关于</a>
         <a href="#works" data-en="Works">作品</a>
+        <a href="projects.html" data-en="Projects">项目</a>
         <a href="#stack" data-en="Stack">技能</a>
         <a href="#notes" data-en="Notes">笔记</a>
         <a href="#contact" data-en="Contact">联系</a>
@@ -131,9 +132,10 @@
     <nav class="mobile-nav">
       <a href="#about" data-en-html="&lt;span&gt;01&lt;/span&gt;About"><span>01</span>关于我</a>
       <a href="#works" data-en-html="&lt;span&gt;02&lt;/span&gt;Works"><span>02</span>作品</a>
-      <a href="#stack" data-en-html="&lt;span&gt;03&lt;/span&gt;Stack"><span>03</span>技能</a>
-      <a href="#notes" data-en-html="&lt;span&gt;04&lt;/span&gt;Notes"><span>04</span>笔记</a>
-      <a href="#contact" data-en-html="&lt;span&gt;05&lt;/span&gt;Contact"><span>05</span>联系</a>
+      <a href="projects.html" data-en-html="&lt;span&gt;03&lt;/span&gt;Projects"><span>03</span>项目列表</a>
+      <a href="#stack" data-en-html="&lt;span&gt;04&lt;/span&gt;Stack"><span>04</span>技能</a>
+      <a href="#notes" data-en-html="&lt;span&gt;05&lt;/span&gt;Notes"><span>05</span>笔记</a>
+      <a href="#contact" data-en-html="&lt;span&gt;06&lt;/span&gt;Contact"><span>06</span>联系</a>
     </nav>
     <div class="mobile-menu-foot">
       <div class="menu-socials">
@@ -202,13 +204,13 @@
         <div class="ticker-group">
           <span class="ticker-item" data-en-html="Yuxin runs, bugs can’t catch up <b>✳</b>">鱼心快跑，Bug 追不到 <b>✳</b></span>
           <span class="ticker-item">Build Better Agents <b>✳</b></span>
-          <span class="ticker-item" data-en-html="25 sites · all hand-written <b>✳</b>">25 个站点 · 全部手写 <b>✳</b></span>
+          <span class="ticker-item" data-en-html="45 repos · always shipping <b>✳</b>">45 个仓库 · 持续在跑 <b>✳</b></span>
           <span class="ticker-item">Harness · MCP · A2A · Evals <b>✳</b></span>
         </div>
         <div class="ticker-group">
           <span class="ticker-item" data-en-html="Yuxin runs, bugs can’t catch up <b>✳</b>">鱼心快跑，Bug 追不到 <b>✳</b></span>
           <span class="ticker-item">Build Better Agents <b>✳</b></span>
-          <span class="ticker-item" data-en-html="25 sites · all hand-written <b>✳</b>">25 个站点 · 全部手写 <b>✳</b></span>
+          <span class="ticker-item" data-en-html="45 repos · always shipping <b>✳</b>">45 个仓库 · 持续在跑 <b>✳</b></span>
           <span class="ticker-item">Harness · MCP · A2A · Evals <b>✳</b></span>
         </div>
       </div>
@@ -296,29 +298,19 @@
         <header class="section-head reveal">
           <div>
             <p class="kicker" data-en-html="&lt;span&gt;02&lt;/span&gt;Works / WORKS"><span>02</span>作品 / WORKS</p>
-            <h2 data-en-html="25 sites,<br>coming alive.">二十五个站点，<br>陆续跑起来。</h2>
+            <h2 data-en-html="A few favourites,<br>the rest one click away.">先放几本代表作，<br>其余的都在下一页。</h2>
           </div>
           <div class="works-side">
-            <p class="section-sub" data-en="From agent engineering all the way to sleep, fat loss and raising kids. Click and read; the two marked “pending” are waiting for their code to land.">从 Agent 工程一路写到睡觉、减脂和养孩子。点开就能读；标着「待上线」的两本，等代码推上来。</p>
-            <ul class="site-stats" aria-label="站点统计" data-en-label="Site statistics">
-              <li><strong data-count="25">25</strong><span data-en="Total sites">站点总数</span></li>
-              <li><strong data-count="18">18</strong><span data-en="Agent manuals">Agent 手册</span></li>
-              <li><strong data-count="6">6</strong><span data-en="Life guides">生活指南</span></li>
+            <p class="section-sub" data-en="Twenty-five hand-written handbooks and 45 public repositories — from agent engineering to sleep, parenting and fat loss. The full, filterable list now lives on its own page.">二十五本手写手册、45 个公开仓库：从 Agent 工程一路写到睡眠、养育和减脂。完整清单与分类筛选放在独立页面，首页只留几本代表作。</p>
+            <ul class="site-stats" aria-label="项目统计" data-en-label="Project statistics">
+              <li><strong data-count="45">45</strong><span data-en="Public repos">公开仓库</span></li>
+              <li><strong data-count="25">25</strong><span data-en="Handbooks">手写手册</span></li>
+              <li><strong data-count="14">14</strong><span data-en="Agent projects">Agent 项目</span></li>
             </ul>
           </div>
         </header>
 
-        <div class="work-filter reveal" role="group" aria-label="按类别筛选项目" data-en-label="Filter projects by category">
-          <span class="filter-label" aria-hidden="true">FILTER</span>
-          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true" data-en-html="All &lt;span&gt;25&lt;/span&gt;">全部 <span>25</span></button>
-          <button class="filter-btn" type="button" data-filter="agent" aria-pressed="false" data-en-html="Agent manuals &lt;span&gt;11&lt;/span&gt;">Agent 手册 <span>11</span></button>
-          <button class="filter-btn" type="button" data-filter="patterns" aria-pressed="false" data-en-html="Pattern guides &lt;span&gt;7&lt;/span&gt;">模式手册 <span>7</span></button>
-          <button class="filter-btn" type="button" data-filter="life" aria-pressed="false" data-en-html="Life guides &lt;span&gt;6&lt;/span&gt;">生活指南 <span>6</span></button>
-          <button class="filter-btn" type="button" data-filter="site" aria-pressed="false" data-en-html="This site &lt;span&gt;1&lt;/span&gt;">本站 <span>1</span></button>
-        </div>
-
-        <div class="work-grid" id="workGrid">
-          <!-- 01 · 旗舰手册 -->
+        <div class="work-grid works-highlights" id="workGrid">
           <a class="work-card work-featured reveal" href="https://yuxin.run/better-agent/" target="_blank" rel="noopener" data-cat="agent" style="--d:0">
             <div class="work-featured-copy">
               <div class="work-top">
@@ -330,7 +322,7 @@
               <ul class="work-points">
                 <li data-en="Context engineering">上下文工程</li>
                 <li data-en="Tool design">工具设计</li>
-                <li data-en="Evals & iteration">评测与迭代</li>
+                <li data-en="Evals &amp; iteration">评测与迭代</li>
                 <li data-en="Bilingual">中英双语</li>
               </ul>
               <span class="work-foot">
@@ -375,7 +367,6 @@
             </div>
           </a>
 
-          <!-- 02—08 · Agent 手册 -->
           <a class="work-card reveal" href="https://yuxin.run/harness-engineering/" target="_blank" rel="noopener" data-cat="agent" style="--d:1">
             <div class="work-top">
               <span class="work-index">02</span>
@@ -390,193 +381,9 @@
             </span>
           </a>
 
-          <a class="work-card reveal" href="https://yuxin.run/deepseek-harness/" target="_blank" rel="noopener" data-cat="agent" style="--d:2">
+          <a class="work-card reveal" href="https://yuxin.run/good-sleep/" target="_blank" rel="noopener" data-cat="life" style="--d:2">
             <div class="work-top">
               <span class="work-index">03</span>
-              <span class="work-kind" data-en="Agent manual / DEEPSEEK">AGENT 手册 / DEEPSEEK</span>
-            </div>
-            <h3 data-en="DeepSeek Harness in Practice">DeepSeek Harness 实战指南</h3>
-            <p data-en="Ten-minute setup, permission boundaries, four modes, event sourcing, a cost ledger, plugin development and production pitfalls — every command ready to copy and run.">十分钟上手、权限边界、四种模式、事件溯源、成本账本、插件开发与生产踩坑，命令可直接复制运行。</p>
-            <ul class="work-points"><li data-en="Ten-minute setup">十分钟上手</li><li data-en="Permission boundaries">权限边界</li><li data-en="Production pitfalls">生产踩坑</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/deepseek-harness</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/super-agent/" target="_blank" rel="noopener" data-cat="agent" style="--d:3">
-            <div class="work-top">
-              <span class="work-index">04</span>
-              <span class="work-kind" data-en="Agent manual / Architecture">AGENT 手册 / 架构拆解</span>
-            </div>
-            <h3 data-en="Inside the Super-agent Architecture">Super-agent 架构讲透</h3>
-            <p data-en="Peel apart the two-tier router/worker split, event-driven flow, async multi-channel design, compute–storage separation and the external watchdog — old ideas borrowed from operating systems.">把双层 Router / Worker、事件驱动、异步多信道、存算分离与外部 Watchdog 一层层拆开，看它从操作系统借来的老主意。</p>
-            <ul class="work-points"><li>Router / Worker</li><li data-en="Event-driven">事件驱动</li><li data-en="Multi-channel">多信道</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/super-agent</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/agent-loop-engineering/" target="_blank" rel="noopener" data-cat="agent" style="--d:4">
-            <div class="work-top">
-              <span class="work-index">05</span>
-              <span class="work-kind" data-en="Agent manual / LOOP">AGENT 手册 / LOOP</span>
-            </div>
-            <h3 data-en="Agent Loop Engineering">Agent Loop 工程</h3>
-            <p data-en="14 chapters on Context → Action → Verify → Loop: stopping conditions, context compression, tool design, HITL, observability and cost control.">14 章讲透 Context → Action → Verify → Loop：停止条件、上下文压缩、工具设计、HITL、可观测性与成本控制。</p>
-            <ul class="work-points"><li data-en="Stopping conditions">停止条件</li><li data-en="Context compression">上下文压缩</li><li>HITL</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/agent-loop-engineering</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/claude-code-analysis/" target="_blank" rel="noopener" data-cat="agent" style="--d:5">
-            <div class="work-top">
-              <span class="work-index">06</span>
-              <span class="work-kind" data-en="Agent manual / Source dive">AGENT 手册 / 源码解析</span>
-            </div>
-            <h3 data-en="Reading the Claude Code Source">Claude Code 源码解析</h3>
-            <p data-en="A deep read of the Claude Code source: the full architecture, the agent loop, system prompts, the tool system, permissions, memory, multi-agent, cost and security.">把 Claude Code 的源码讲透：架构全景、Agent 循环、System Prompt、工具系统、权限、记忆、多 Agent、成本与安全。</p>
-            <ul class="work-points"><li data-en="Architecture">架构全景</li><li>System Prompt</li><li data-en="Multi-agent">多 Agent</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/claude-code-analysis</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/agent-ontology/" target="_blank" rel="noopener" data-cat="agent" style="--d:6">
-            <div class="work-top">
-              <span class="work-index">07</span>
-              <span class="work-kind" data-en="Agent manual / Ontology">AGENT 手册 / 本体论</span>
-            </div>
-            <h3 data-en="Agent Ontology in Practice">Agent 本体论实战指南</h3>
-            <p data-en="From ontology and the semantic layer to multi-agent orchestration and MCP: 12 chapters of diagrams, code and case studies that explain what the agent is actually talking about.">从本体论、语义层到多智能体编排与 MCP，12 章图解、代码与落地案例，把“它到底在说什么”讲清楚。</p>
-            <ul class="work-points"><li data-en="Semantic layer">语义层</li><li data-en="Multi-agent orchestration">多智能体编排</li><li>MCP</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/agent-ontology</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/langchain-langgraph/" target="_blank" rel="noopener" data-cat="agent" style="--d:7">
-            <div class="work-top">
-              <span class="work-index">08</span>
-              <span class="work-kind" data-en="Agent manual / LANGGRAPH">AGENT 手册 / LANGGRAPH</span>
-            </div>
-            <h3 data-en="LangGraph &amp; LangChain in Practice">LangGraph &amp; LangChain 实战</h3>
-            <p data-en="Clarify how the two differ and how to choose, then go deep on LangGraph: mental models, state, routing, persistence and end-to-end human-in-the-loop delivery.">讲清两者区别与选型，再以 LangGraph 为核心：心智模型、状态、路由、持久化到人机协同的端到端落地。</p>
-            <ul class="work-points"><li data-en="Choosing between them">选型对比</li><li data-en="State &amp; routing">状态与路由</li><li data-en="Persistence">持久化</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/langchain-langgraph</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <!-- 09—15 · 模式手册 -->
-          <a class="work-card reveal" href="https://yuxin.run/agent-evaluation-patterns/" target="_blank" rel="noopener" data-cat="patterns" style="--d:0">
-            <div class="work-top">
-              <span class="work-index">09</span>
-              <span class="work-kind" data-en="Pattern guide / EVALS">模式手册 / EVALS</span>
-            </div>
-            <h3 data-en="Agent Evaluation Patterns">Agent 评测手册</h3>
-            <p data-en="Eval datasets, four kinds of judges, trajectory evaluation, CI gates, A/B tests and online sampling — from theory to production, because feelings don’t count.">评测数据集、四大评判器、轨迹评测、CI 门禁、A/B 实验与线上抽样，从原理到生产，感觉不算数。</p>
-            <ul class="work-points"><li data-en="Four judges">四大评判器</li><li data-en="Trajectory evals">轨迹评测</li><li data-en="CI gates">CI 门禁</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/agent-evaluation-patterns</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/agent-memory-patterns/" target="_blank" rel="noopener" data-cat="patterns" style="--d:1">
-            <div class="work-top">
-              <span class="work-index">10</span>
-              <span class="work-kind" data-en="Pattern guide / MEMORY">模式手册 / MEMORY</span>
-            </div>
-            <h3 data-en="Agent Memory Patterns">Agent 记忆手册</h3>
-            <p data-en="Layered memory, on-demand retrieval, compression and forgetting, multi-tenant isolation, plus a catalogue of production bugs — from theory to production.">分层记忆、按需检索、压缩遗忘、多租户隔离，再加一份生产 Bug 大全，从原理到生产。</p>
-            <ul class="work-points"><li data-en="Layered memory">分层记忆</li><li data-en="Compression &amp; dedup">压缩去重</li><li data-en="Multi-tenant">多租户</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/agent-memory-patterns</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/agent-observability-patterns/" target="_blank" rel="noopener" data-cat="patterns" style="--d:2">
-            <div class="work-top">
-              <span class="work-index">11</span>
-              <span class="work-kind" data-en="Pattern guide / OBSERVABILITY">模式手册 / OBSERVABILITY</span>
-            </div>
-            <h3 data-en="Agent Observability Patterns">Agent 可观测性手册</h3>
-            <p data-en="Traces, metrics, logs, evals, alerts and dashboards: turn the agent’s black box into a chain you can actually see.">Trace、Metrics、Logs、Evals、告警与看板，把 Agent 的黑盒变成一条能看清的链路。</p>
-            <ul class="work-points"><li>Trace</li><li>Metrics</li><li data-en="Alerts &amp; dashboards">告警看板</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/agent-observability-patterns</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/agent-skillhub-patterns/" target="_blank" rel="noopener" data-cat="patterns" style="--d:3">
-            <div class="work-top">
-              <span class="work-index">12</span>
-              <span class="work-kind" data-en="Pattern guide / SKILL HUB">模式手册 / SKILL HUB</span>
-            </div>
-            <h3 data-en="Skill Hub Patterns">Skill Hub 手册</h3>
-            <p data-en="Skill registration, versioning, permission control, secure sandboxes, auto-discovery, auditing and billing — build it from zero to production grade.">技能注册、版本管理、权限控制、安全沙箱、自动发现与审计计费，从零搭到生产级。</p>
-            <ul class="work-points"><li data-en="Skill registry">技能注册</li><li data-en="Secure sandbox">安全沙箱</li><li data-en="Audit &amp; billing">审计计费</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/agent-skillhub-patterns</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/a2a-patterns/" target="_blank" rel="noopener" data-cat="patterns" style="--d:4">
-            <div class="work-top">
-              <span class="work-index">13</span>
-              <span class="work-kind" data-en="Pattern guide / A2A">模式手册 / A2A</span>
-            </div>
-            <h3 data-en="A2A Patterns">A2A 模式手册</h3>
-            <p data-en="The agent-to-agent protocol, taken apart: task lifecycle, A2A vs MCP, seven deployment patterns and secure authentication.">Agent-to-Agent 通信协议拆开讲：任务生命周期、A2A vs MCP、七种落地模式与安全鉴权。</p>
-            <ul class="work-points"><li data-en="Protocol breakdown">协议拆解</li><li>A2A vs MCP</li><li data-en="Secure auth">安全鉴权</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/a2a-patterns</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/mcp-patterns/" target="_blank" rel="noopener" data-cat="patterns" style="--d:5">
-            <div class="work-top">
-              <span class="work-index">14</span>
-              <span class="work-kind" data-en="Pattern guide / MCP">模式手册 / MCP</span>
-            </div>
-            <h3>MCP Patterns</h3>
-            <p data-en="Engineering patterns for MCP servers: protocol, transport, auth, multi-tenancy, debugging, and wiring them into skill hubs and agent frameworks.">MCP Server 工程模式：协议、传输、鉴权、多租户、调试，以及 Skill Hub 与 Agent 框架对接。</p>
-            <ul class="work-points"><li data-en="Transport">传输</li><li data-en="Auth">鉴权</li><li data-en="Multi-tenant">多租户</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/mcp-patterns</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/llm-gateway-patterns/" target="_blank" rel="noopener" data-cat="patterns" style="--d:6">
-            <div class="work-top">
-              <span class="work-index">15</span>
-              <span class="work-kind" data-en="Pattern guide / GATEWAY">模式手册 / GATEWAY</span>
-            </div>
-            <h3>LLM Gateway Patterns</h3>
-            <p data-en="Upgrade from “the model API works” to “it survives production traffic, cost and failures”: routing, caching, rate limiting and fault tolerance.">把「能调通模型 API」升级成「能在生产扛住流量、成本与故障」：路由、缓存、限流与容错。</p>
-            <ul class="work-points"><li data-en="Routing">路由</li><li data-en="Rate limits &amp; fallbacks">限流容错</li><li data-en="Shipping checklist">落地清单</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/llm-gateway-patterns</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <!-- 16—21 · 生活指南 -->
-          <a class="work-card reveal" href="https://yuxin.run/good-sleep/" target="_blank" rel="noopener" data-cat="life" style="--d:0">
-            <div class="work-top">
-              <span class="work-index">16</span>
               <span class="work-kind" data-en="Life guide / SLEEP">生活指南 / SLEEP</span>
             </div>
             <h3 data-en="All About Sleep">睡觉这件事</h3>
@@ -587,163 +394,14 @@
               <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
             </span>
           </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/child-rearing/" target="_blank" rel="noopener" data-cat="life" style="--d:1">
-            <div class="work-top">
-              <span class="work-index">17</span>
-              <span class="work-kind" data-en="Life guide / Parenting">生活指南 / 养育</span>
-            </div>
-            <h3 data-en="Raising a Human">养大一个人</h3>
-            <p data-en="A stage-by-stage parenting handbook from birth to graduation: hard numbers for sleep, screens and exercise, real differences between boys and girls, and what to be present for in the AI era. Fully listenable.">从出生到大学毕业的分阶段养育手册：睡眠屏幕运动的硬指标、男孩女孩的真实差异、AI 时代该陪什么。全站可以听。</p>
-            <ul class="work-points"><li data-en="By stage">分阶段</li><li data-en="Hard numbers">硬指标</li><li data-en="Myth-busting">辟谣</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/child-rearing</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/live-better/" target="_blank" rel="noopener" data-cat="life" style="--d:2">
-            <div class="work-top">
-              <span class="work-index">18</span>
-              <span class="work-kind" data-en="Life guide / LIFE">生活指南 / LIFE</span>
-            </div>
-            <h3 data-en="Living Better">活得更好</h3>
-            <p data-en="20 chapters on meaning, partnership and marriage, raising kids, buying a home in the city and retirement — with light and dark themes, and advice you can use today.">关于人生意义、择偶婚姻、孩子教育、城市买房与养老的 20 章指南，白天夜晚双主题，每条建议今天就能用。</p>
-            <ul class="work-points"><li data-en="20 chapters">20 章</li><li data-en="Two themes">双主题</li><li data-en="Actionable">可执行</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/live-better</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/lean-strong/" target="_blank" rel="noopener" data-cat="life" style="--d:3">
-            <div class="work-top">
-              <span class="work-index">19</span>
-              <span class="work-kind" data-en="Life guide / FITNESS">生活指南 / FITNESS</span>
-            </div>
-            <h3 data-en="Lean &amp; Strong">轻与壮</h3>
-            <p data-en="Fat loss and muscle gain in plain language: calorie deficits, protein, strength training, sleep and plateaus, with calculators and printable checklists.">用大白话讲清减脂与增肌：热量缺口、蛋白质、力量训练、睡眠与平台期，附计算器与可打印清单。</p>
-            <ul class="work-points"><li data-en="Calorie deficit">热量缺口</li><li data-en="Strength training">力量训练</li><li data-en="Calculators">计算器</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/lean-strong</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/common-algorithms/" target="_blank" rel="noopener" data-cat="life" style="--d:4">
-            <div class="work-top">
-              <span class="work-index">20</span>
-              <span class="work-kind" data-en="Life guide / Algorithms">生活指南 / 算法</span>
-            </div>
-            <h3 data-en="How Algorithms Really Work">算法这件事</h3>
-            <p data-en="The algorithms running quietly through daily life: why navigation takes the long way, how photos shrink, why a payment sometimes gets blocked. 42 pieces, fully listenable.">讲生活里到处都在跑的算法：导航凭什么这么绕、照片为什么能变小、扫码付款为什么有时被拦。42 篇，可以听。</p>
-            <ul class="work-points"><li data-en="42 pieces">42 篇</li><li data-en="Complexity">复杂度</li><li data-en="Audio edition">可听</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/common-algorithms</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card reveal" href="https://yuxin.run/start-a-business/" target="_blank" rel="noopener" data-cat="life" style="--d:5">
-            <div class="work-top">
-              <span class="work-index">21</span>
-              <span class="work-kind" data-en="Life guide / Business">生活指南 / 生意</span>
-            </div>
-            <h3 data-en="Starting a Business">创业这件事</h3>
-            <p data-en="Building a business from zero: whether to quit, how to pick an industry, when a single order breaks even, the cost of funding and who controls the equity. 38 pieces, fully listenable.">从 0 开始做一门生意：要不要辞职、行业怎么选、一单怎么算平、融资的代价与股权控制权。38 篇，可以听。</p>
-            <ul class="work-points"><li data-en="38 pieces">38 篇</li><li data-en="Unit economics">单位经济</li><li data-en="Equity">股权</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/start-a-business</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <!-- 22—24 · 新增：FDE / 排程 / RAG -->
-          <a class="work-card reveal" href="https://yuxin.run/forward-deployed-engineer/" target="_blank" rel="noopener" data-cat="agent" style="--d:0">
-            <div class="work-top">
-              <span class="work-index">22</span>
-              <span class="work-kind" data-en="Agent manual / FDE">AGENT 手册 / FDE</span>
-            </div>
-            <h3 data-en="The Forward Deployed Engineer">FDE 这件事</h3>
-            <p data-en="Everything about the forward deployed engineer: what the role really is, what the job description says, which skills matter, how pay compares, how to move into it and how to do it well. Fully listenable.">把 Forward Deployed Engineer 讲透：它到底是什么、JD 里写了什么、要会哪些技术、中外薪资如何、怎么转型、怎么干得更好。全站可以听。</p>
-            <ul class="work-points"><li data-en="Role breakdown">角色拆解</li><li data-en="Skill stack">技能栈</li><li data-en="Career path">转型路线</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/forward-deployed-engineer</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card is-pending reveal" href="https://yuxin.run/production-scheduling-agent/" target="_blank" rel="noopener" data-cat="agent" style="--d:1">
-            <div class="work-top">
-              <span class="work-index">23</span>
-              <span class="work-kind" data-en="Agent manual / Scheduling">AGENT 手册 / 排程</span>
-            </div>
-            <h3 data-en="Production Scheduling Agent">生产排程 Agent</h3>
-            <p data-en="Translate shop-floor constraints into a model: operations, capacity, due dates, changeovers. Let the agent translate, explain and reschedule — not guess.">把车间约束翻译成模型：工序、产能、交期、换线。让 Agent 负责翻译、解释与重排，而不是凭感觉排。</p>
-            <ul class="work-points"><li data-en="Constraint modelling">约束建模</li><li data-en="Exception rescheduling">异常重排</li><li data-en="Conflict explanation">冲突解释</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/production-scheduling-agent</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <a class="work-card is-pending reveal" href="https://yuxin.run/rag-flow/" target="_blank" rel="noopener" data-cat="agent" style="--d:2">
-            <div class="work-top">
-              <span class="work-index">24</span>
-              <span class="work-kind" data-en="Agent manual / RAG">AGENT 手册 / RAG</span>
-            </div>
-            <h3 data-en="The Full RAG Pipeline">RAG 全流程</h3>
-            <p data-en="From chunking and indexing to retrieval, reranking, generation and evaluation — every stage as a pipeline you can run, not a pile of parameter tips.">从切分、索引到召回、重排、生成与评测，把 RAG 的每个环节做成能跑起来的流程，而不是一堆参数推荐。</p>
-            <ul class="work-points"><li data-en="Chunking &amp; indexing">切分与索引</li><li data-en="Hybrid retrieval">双路召回</li><li data-en="Eval loop">评测闭环</li></ul>
-            <span class="work-foot">
-              <span class="work-domain">/rag-flow</span>
-              <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-            </span>
-          </a>
-
-          <!-- 25 · 本站 -->
-          <a class="work-card work-wide work-site reveal" href="https://yuxin.run/" data-cat="site" style="--d:0">
-            <div class="work-featured-copy">
-              <div class="work-top">
-                <span class="work-index">25</span>
-                <span class="work-kind" data-en="Personal site / THIS SITE">个人站 / THIS SITE</span>
-              </div>
-              <h3 data-en="Yuxin Run · Homepage">鱼心快跑 · 个人主页</h3>
-              <p data-en="The page you’re on. Hand-written HTML, CSS and JavaScript — no framework, no build step, just the words worth saying.">你正在看的这一页。手写 HTML / CSS / JavaScript，没有框架、没有构建步骤，只把想说的话讲清楚。</p>
-              <span class="work-foot">
-                <span class="work-domain" data-en="yuxin.run — right here">yuxin.run — 就是这里</span>
-                <span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-              </span>
-            </div>
-            <div class="work-art art-logo">
-              <img src="assets/img/yuxin-run.png" alt="鱼心快跑 Logo" data-en-alt="Yuxin Run logo" width="546" height="363" loading="lazy">
-            </div>
-          </a>
         </div>
 
-        <div class="wip reveal">
-          <div class="wip-head">
-            <h3 data-en="About “pending”">关于「待上线」</h3>
-            <span>PENDING</span>
-          </div>
-          <div class="wip-rows">
-            <div class="wip-row">
-              <span class="wip-year">LOCAL</span>
-              <div class="wip-main">
-                <h4 data-en="production-scheduling-agent · Production Scheduling Agent">production-scheduling-agent · 生产排程 Agent</h4>
-                <p data-en="The code is written locally, just not pushed yet. The door is already here — the day it lands, the link comes alive and this page never needs editing.">代码在本地写着，只是还没推。入口先摆在这儿——推上去那天，链接自然就活了，主页不用再改。</p>
-              </div>
-              <span class="wip-status" data-en="Not pushed">待推送</span>
-            </div>
-            <div class="wip-row">
-              <span class="wip-year">LOCAL</span>
-              <div class="wip-main">
-                <h4 data-en="rag-flow · The Full RAG Pipeline">rag-flow · RAG 全流程</h4>
-                <p data-en="Same story: the repository exists, the door is in place, and the handbook ships when it’s finished.">同理：仓库已建、入口已就位，等手册写完一起推。</p>
-              </div>
-              <span class="wip-status" data-en="Not pushed">待推送</span>
-            </div>
-          </div>
+        <div class="works-more reveal">
+          <a class="btn btn-primary" href="projects.html">
+            <span data-en="Browse all 45 projects">查看全部 45 个项目</span>
+            <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </a>
+          <p data-en="Filter by Agent, patterns, life guides and more.">按 Agent、模式、生活指南分类筛选。</p>
         </div>
       </div>
     </section>
@@ -944,7 +602,7 @@
       <div class="footer-col">
         <h4 data-en="This site">本站</h4>
         <a href="#about" data-en="About">关于</a>
-        <a href="#works" data-en="All works">全部作品</a>
+        <a href="projects.html" data-en="All projects">全部项目</a>
         <a href="https://github.com/yuxinrun" target="_blank" rel="noopener">GitHub</a>
         <a href="mailto:yuxink@126.com" data-en="Email">邮箱</a>
       </div>
