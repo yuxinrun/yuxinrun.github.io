@@ -18,8 +18,8 @@
       zh: {
         title: '鱼心快跑 · 鱼心 | AI Agent 工程师',
         siteName: '鱼心快跑',
-        desc: '鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。25 本手写手册与 45 个公开仓库：Agent 工程、工程模式，以及睡眠、养育、减脂与算法的生活指南。',
-        ogDesc: '鱼心快跑，Bug 追不到。25 本手写手册、45 个公开仓库：Agent 工程、模式手册与生活指南。',
+        desc: '鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。在 yuxinrun 与 steque 两个 GitHub 组织下维护 72 个公开项目：Agent 工程、模式手册、商业与人文研究、生活指南。',
+        ogDesc: '鱼心快跑，Bug 追不到。两个 GitHub 组织下的 72 个公开仓库：Agent 工程、模式手册、商业与人文研究、生活指南。',
         twDesc: '鱼心快跑，Bug 追不到。一个专注 AI Agent 与工程效率的程序员。',
         imageAlt: '鱼心快跑，Bug 追不到。',
         locale: 'zh_CN'
@@ -27,8 +27,8 @@
       en: {
         title: 'Yuxin Run · Yuxin | AI Agent Engineer',
         siteName: 'Yuxin Run',
-        desc: 'Yuxin is an AI agent engineer whose motto is “Yuxin runs, bugs can’t catch up”. 25 hand-written handbooks and 45 public repositories: agent engineering, pattern guides, and life guides on sleep, parenting and fat loss.',
-        ogDesc: 'Yuxin runs, bugs can’t catch up. 25 handbooks, 45 repositories: agent engineering, patterns and life guides.',
+        desc: 'Yuxin is an AI agent engineer whose motto is “Yuxin runs, bugs can’t catch up”. 72 public projects across the yuxinrun and steque GitHub organisations: agent engineering, pattern guides, business, humanities and life guides.',
+        ogDesc: 'Yuxin runs, bugs can’t catch up. 72 repositories across two GitHub organisations: agent engineering, patterns, business, humanities and life guides.',
         twDesc: 'Yuxin runs, bugs can’t catch up. A programmer focused on AI agents and engineering efficiency.',
         imageAlt: 'Yuxin runs, bugs can’t catch up.',
         locale: 'en_US'
@@ -36,20 +36,20 @@
     },
     projects: {
       zh: {
-        title: '项目列表 · 鱼心快跑 | 45 个公开仓库',
+        title: '项目列表 · 鱼心快跑 | 72 个公开仓库',
         siteName: '鱼心快跑',
-        desc: '鱼心在 GitHub 上的 45 个公开项目：Agent 手册、工程模式、生活指南与各种实验。按类别筛选，直接打开源码或在线手册。',
-        ogDesc: '45 个公开仓库：Agent 手册、工程模式、生活指南与实验项目。',
-        twDesc: '45 个公开仓库，按类别筛选，直接打开源码。',
+        desc: '鱼心在 GitHub 两个组织下的 72 个公开项目：Agent 手册、工程模式、商业研究、人文通识与生活指南。按类别筛选，直接打开源码或在线站点。',
+        ogDesc: '72 个公开仓库：Agent 手册、工程模式、商业与人文研究、生活指南与实验项目。',
+        twDesc: '72 个公开仓库，按类别筛选，直接打开源码。',
         imageAlt: '鱼心快跑，Bug 追不到。',
         locale: 'zh_CN'
       },
       en: {
-        title: 'Projects · Yuxin Run | 45 public repositories',
+        title: 'Projects · Yuxin Run | 72 public repositories',
         siteName: 'Yuxin Run',
-        desc: '45 public repositories by Yuxin on GitHub: agent manuals, engineering patterns, life guides and experiments. Filter by category and open the code or the live handbook.',
-        ogDesc: '45 public repositories: agent manuals, pattern guides, life guides and experiments.',
-        twDesc: '45 public repositories, filterable by category, with links to the code.',
+        desc: '72 public repositories by Yuxin across two GitHub organisations: agent manuals, engineering patterns, business and humanities research, and life guides. Filter by category and open the code or the live site.',
+        ogDesc: '72 public repositories: agent manuals, pattern guides, business and humanities research, life guides and experiments.',
+        twDesc: '72 public repositories, filterable by category, with links to the code.',
         imageAlt: 'Yuxin runs, bugs can’t catch up.',
         locale: 'en_US'
       }
