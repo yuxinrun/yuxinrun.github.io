@@ -18,8 +18,8 @@
       zh: {
         title: '鱼心快跑 · 鱼心 | AI Agent 工程师',
         siteName: '鱼心快跑',
-        desc: '鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。在 yuxinrun 与 steque 两个 GitHub 组织下维护 72 个公开项目：Agent 工程、模式手册、商业与人文研究、生活指南。',
-        ogDesc: '鱼心快跑，Bug 追不到。两个 GitHub 组织下的 72 个公开仓库：Agent 工程、模式手册、商业与人文研究、生活指南。',
+        desc: '鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。在 yuxinrun 与 steque 两个 GitHub 组织下维护 71 个公开项目：Agent 工程、模式手册、商业与人文研究、生活指南。',
+        ogDesc: '鱼心快跑，Bug 追不到。两个 GitHub 组织下的 71 个公开仓库：Agent 工程、模式手册、商业与人文研究、生活指南。',
         twDesc: '鱼心快跑，Bug 追不到。一个专注 AI Agent 与工程效率的程序员。',
         imageAlt: '鱼心快跑，Bug 追不到。',
         locale: 'zh_CN'
@@ -27,8 +27,8 @@
       en: {
         title: 'Yuxin Run · Yuxin | AI Agent Engineer',
         siteName: 'Yuxin Run',
-        desc: 'Yuxin is an AI agent engineer whose motto is “Yuxin runs, bugs can’t catch up”. 72 public projects across the yuxinrun and steque GitHub organisations: agent engineering, pattern guides, business, humanities and life guides.',
-        ogDesc: 'Yuxin runs, bugs can’t catch up. 72 repositories across two GitHub organisations: agent engineering, patterns, business, humanities and life guides.',
+        desc: 'Yuxin is an AI agent engineer whose motto is “Yuxin runs, bugs can’t catch up”. 71 public projects across the yuxinrun and steque GitHub organisations: agent engineering, pattern guides, business, humanities and life guides.',
+        ogDesc: 'Yuxin runs, bugs can’t catch up. 71 repositories across two GitHub organisations: agent engineering, patterns, business, humanities and life guides.',
         twDesc: 'Yuxin runs, bugs can’t catch up. A programmer focused on AI agents and engineering efficiency.',
         imageAlt: 'Yuxin runs, bugs can’t catch up.',
         locale: 'en_US'
