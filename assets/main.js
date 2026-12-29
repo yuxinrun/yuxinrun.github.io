@@ -36,20 +36,20 @@
     },
     projects: {
       zh: {
-        title: '项目列表 · 鱼心快跑 | 72 个公开仓库',
+        title: '项目列表 · 鱼心快跑 | 71 个公开仓库',
         siteName: '鱼心快跑',
-        desc: '鱼心在 GitHub 两个组织下的 72 个公开项目：Agent 手册、工程模式、商业研究、人文通识与生活指南。按类别筛选，直接打开源码或在线站点。',
-        ogDesc: '72 个公开仓库：Agent 手册、工程模式、商业与人文研究、生活指南与实验项目。',
-        twDesc: '72 个公开仓库，按类别筛选，直接打开源码。',
+        desc: '鱼心在 GitHub 两个组织下的 71 个公开项目：Agent 手册、工程模式、商业研究、人文通识与生活指南。按类别筛选，直接打开源码或在线站点。',
+        ogDesc: '71 个公开仓库：Agent 手册、工程模式、商业与人文研究、生活指南与实验项目。',
+        twDesc: '71 个公开仓库，按类别筛选，直接打开源码。',
         imageAlt: '鱼心快跑，Bug 追不到。',
         locale: 'zh_CN'
       },
       en: {
-        title: 'Projects · Yuxin Run | 72 public repositories',
+        title: 'Projects · Yuxin Run | 71 public repositories',
         siteName: 'Yuxin Run',
-        desc: '72 public repositories by Yuxin across two GitHub organisations: agent manuals, engineering patterns, business and humanities research, and life guides. Filter by category and open the code or the live site.',
-        ogDesc: '72 public repositories: agent manuals, pattern guides, business and humanities research, life guides and experiments.',
-        twDesc: '72 public repositories, filterable by category, with links to the code.',
+        desc: '71 public repositories by Yuxin across two GitHub organisations: agent manuals, engineering patterns, business and humanities research, and life guides. Filter by category and open the code or the live site.',
+        ogDesc: '71 public repositories: agent manuals, pattern guides, business and humanities research, life guides and experiments.',
+        twDesc: '71 public repositories, filterable by category, with links to the code.',
         imageAlt: 'Yuxin runs, bugs can’t catch up.',
         locale: 'en_US'
       }
