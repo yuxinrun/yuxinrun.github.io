@@ -6,27 +6,30 @@
   <title>项目列表 · 鱼心快跑 | 71 个公开仓库</title>
   <meta name="description" content="鱼心在 GitHub 两个组织下的 71 个公开项目：Agent 手册、工程模式、商业研究、人文通识与生活指南。按类别筛选，直接打开源码或在线站点。">
   <meta name="author" content="鱼心">
-  <meta name="theme-color" content="#F6F3EC">
-  <link rel="canonical" href="https://yuxin.run/projects.html">
+  <meta name="theme-color" content="#F7FAFC">
+  <link rel="canonical" href="https://www.yuxin.run/projects.html">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="鱼心快跑">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:url" content="https://yuxin.run/projects.html">
+  <meta property="og:url" content="https://www.yuxin.run/projects.html">
   <meta property="og:title" content="项目列表 · 鱼心快跑 | 71 个公开仓库">
   <meta property="og:description" content="71 个公开仓库：Agent 手册、工程模式、商业与人文研究、生活指南与实验项目。">
-  <meta property="og:image" content="https://yuxin.run/assets/img/og-cover.png">
+  <meta property="og:image" content="https://www.yuxin.run/assets/img/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="鱼心快跑，Bug 追不到。">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="项目列表 · 鱼心快跑">
   <meta name="twitter:description" content="71 个公开仓库，按类别筛选，直接打开源码。">
-  <meta name="twitter:image" content="https://yuxin.run/assets/img/og-cover.png">
+  <meta name="twitter:image" content="https://www.yuxin.run/assets/img/og-cover.png">
 
-  <link rel="icon" href="assets/img/icon-512.png" type="image/png" sizes="512x512">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="icon" href="assets/img/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="assets/img/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" as="image" href="assets/img/yuxin-run.png">
+  <link rel="preload" as="image" href="assets/img/logo-fish.png">
   <link rel="stylesheet" href="assets/styles.css">
 
   <script>
@@ -59,9 +62,9 @@
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "鱼心快跑 · 项目列表",
-    "url": "https://yuxin.run/projects.html",
+    "url": "https://www.yuxin.run/projects.html",
     "description": "鱼心的 71 个公开 GitHub 仓库，分布在 yuxinrun 与 steque 两个组织，按 Agent、模式手册、商业、人文、生活指南与其他项目分类。",
-    "isPartOf": { "@type": "WebSite", "name": "鱼心快跑", "url": "https://yuxin.run/" }
+    "isPartOf": { "@type": "WebSite", "name": "鱼心快跑", "url": "https://www.yuxin.run/" }
   }
   </script>
 </head>
@@ -87,7 +90,7 @@
   <header class="site-header" id="siteHeader">
     <div class="shell header-inner">
       <a class="brand" href="index.html" aria-label="鱼心快跑，回到首页" data-en-label="Yuxin Run, back to home">
-        <span class="brand-mark"><img src="assets/img/yuxin-run.png" alt="" width="44" height="29"></span>
+        <span class="brand-mark"><img src="assets/img/logo-fish.png" alt="" width="504" height="414"></span>
         <span class="brand-text">
           <strong data-en="Yuxin Run">鱼心快跑</strong>
           <small>YUXIN RUN</small>
@@ -100,10 +103,12 @@
         <a class="is-active" href="projects.html" aria-current="page" data-en="Projects">项目</a>
         <a href="index.html#stack" data-en="Stack">技能</a>
         <a href="index.html#notes" data-en="Notes">笔记</a>
-        <a href="index.html#contact" data-en="Contact">联系</a>
       </nav>
 
       <div class="header-actions">
+        <a class="icon-btn header-github" href="https://github.com/yuxinrun" target="_blank" rel="noopener" aria-label="在 GitHub 上查看鱼心" data-en-label="View Yuxin on GitHub">
+          <svg class="i fill" aria-hidden="true"><use href="#i-github"/></svg>
+        </a>
         <button class="icon-btn lang-toggle" id="langToggle" type="button" aria-label="Switch to English" aria-pressed="false">
           <span class="lang-label" aria-hidden="true">EN</span>
         </button>
@@ -111,9 +116,9 @@
           <svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg>
           <svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg>
         </button>
-        <a class="btn btn-ghost header-cta" href="https://yuxinrun.github.io/better-agent/" target="_blank" rel="noopener">
-          <span data-en="Agent Guide">Agent 指南</span>
-          <svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+        <a class="btn btn-primary header-cta" href="index.html#contact">
+          <span data-en="Get in touch">联系我</span>
+          <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg>
         </a>
         <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
           <svg class="i menu-icon" aria-hidden="true"><use href="#i-menu"/></svg>
@@ -124,7 +129,7 @@
   </header>
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true" aria-label="移动端导航" data-en-label="Mobile navigation">
-    <img class="mobile-menu-mark" src="assets/img/yuxin-run.png" alt="" width="546" height="363" aria-hidden="true">
+    <img class="mobile-menu-mark" src="assets/img/logo-fish.png" alt="" width="504" height="414" aria-hidden="true">
     <nav class="mobile-nav">
       <a href="index.html#about" data-en-html="&lt;span&gt;01&lt;/span&gt;About"><span>01</span>关于我</a>
       <a href="index.html#works" data-en-html="&lt;span&gt;02&lt;/span&gt;Works"><span>02</span>作品</a>
@@ -367,9 +372,9 @@
             <span class="work-foot"><span class="work-domain"><a href="https://github.com/yuxinrun/production-scheduling-agent" target="_blank" rel="noopener">yuxinrun/production-scheduling-agent</a></span><span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span></span>
           </article>
 
-          <article class="work-card project-card reveal" data-cat="site" style="--d:2"><a class="project-hit" href="https://yuxin.run/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"></a>
+          <article class="work-card project-card reveal" data-cat="site" style="--d:2"><a class="project-hit" href="https://www.yuxin.run/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"></a>
             <div class="work-top"><span class="work-index">24</span><span class="work-kind" data-en="Personal site / THIS SITE">个人站 / 本站</span></div>
-            <h3><a href="https://yuxin.run/" data-en="Yuxin Run · Homepage">鱼心快跑 · 个人主页</a></h3>
+            <h3><a href="https://www.yuxin.run/" data-en="Yuxin Run · Homepage">鱼心快跑 · 个人主页</a></h3>
             <p data-en="Hand-written HTML, CSS and JavaScript — no framework, no build step.">手写 HTML / CSS / JavaScript，没有框架、没有构建步骤。</p>
             <ul class="work-points"><li>HTML</li><li class="tag-live" data-en="Live site">在线站点</li></ul>
             <span class="work-foot"><span class="work-domain"><a href="https://github.com/yuxinrun/yuxinrun.github.io" target="_blank" rel="noopener">yuxinrun/yuxinrun.github.io</a></span><span class="work-go" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span></span>
@@ -765,8 +770,12 @@
     </div>
     <div class="shell footer-inner">
       <div class="footer-brand">
-        <span class="brand-mark small"><img src="assets/img/yuxin-run.png" alt="" width="40" height="27" loading="lazy"></span>
-        <p data-en="Yuxin runs, bugs can’t catch up.">鱼心快跑，Bug 追不到。</p>
+        <img src="assets/img/logo-fish.png" alt="" width="504" height="414" loading="lazy">
+        <div class="footer-brand-text">
+          <strong data-en="Yuxin Run">鱼心快跑</strong>
+          <small>YUXIN.RUN</small>
+          <p data-en="Yuxin runs, bugs can’t catch up.">鱼心快跑，Bug 追不到。</p>
+        </div>
       </div>
       <p class="copyright">© <span id="year">2026</span> <span data-en="Yuxin Run">鱼心快跑</span></p>
       <a class="to-top-link" href="#main"><span data-en="Back to top">回到顶部</span> <svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>

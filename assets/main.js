@@ -20,7 +20,7 @@
         siteName: '鱼心快跑',
         desc: '鱼心，AI Agent 工程师，「鱼心快跑，Bug 追不到」。在 yuxinrun 与 steque 两个 GitHub 组织下维护 71 个公开项目：Agent 工程、模式手册、商业与人文研究、生活指南。',
         ogDesc: '鱼心快跑，Bug 追不到。两个 GitHub 组织下的 71 个公开仓库：Agent 工程、模式手册、商业与人文研究、生活指南。',
-        twDesc: '鱼心快跑，Bug 追不到。一个专注 AI Agent 与工程效率的程序员。',
+        twDesc: '鱼心快跑，Bug 追不到。一个专注 AI Agent 与工程效率的工程师。',
         imageAlt: '鱼心快跑，Bug 追不到。',
         locale: 'zh_CN'
       },
@@ -29,7 +29,7 @@
         siteName: 'Yuxin Run',
         desc: 'Yuxin is an AI agent engineer whose motto is “Yuxin runs, bugs can’t catch up”. 71 public projects across the yuxinrun and steque GitHub organisations: agent engineering, pattern guides, business, humanities and life guides.',
         ogDesc: 'Yuxin runs, bugs can’t catch up. 71 repositories across two GitHub organisations: agent engineering, patterns, business, humanities and life guides.',
-        twDesc: 'Yuxin runs, bugs can’t catch up. A programmer focused on AI agents and engineering efficiency.',
+        twDesc: 'Yuxin runs, bugs can’t catch up. An engineer focused on AI agents and engineering efficiency.',
         imageAlt: 'Yuxin runs, bugs can’t catch up.',
         locale: 'en_US'
       }
@@ -154,7 +154,7 @@
 
   function applyTheme(theme, persist) {
     root.dataset.theme = theme;
-    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#0F1413' : '#F6F3EC');
+    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#070F24' : '#F7FAFC');
     if (themeBtn) {
       themeBtn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
       themeBtn.setAttribute('aria-label', theme === 'dark' ? t().themeToLight : t().themeToDark);
@@ -375,7 +375,7 @@
     });
   }
 
-  /* ---------- Hero card tilt (fine pointers only) ---------- */
+  /* ---------- Hero mascot tilt (fine pointers only) ---------- */
   var tiltCard = $('[data-tilt]');
 
   if (tiltCard && window.matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceMotion.matches) {
@@ -384,8 +384,8 @@
     var targetY = 0;
 
     var renderTilt = function () {
-      tiltCard.style.setProperty('--tx', targetX.toFixed(2) + 'px');
-      tiltCard.style.setProperty('--ty', targetY.toFixed(2) + 'px');
+      tiltCard.style.setProperty('--mx', targetX.toFixed(2) + 'px');
+      tiltCard.style.setProperty('--my', targetY.toFixed(2) + 'px');
       frameRequested = false;
     };
 
@@ -564,11 +564,14 @@
   }
 
   /* ---------- Little easter egg: the fish wiggles ---------- */
-  $$('.brand-mark, .logo-frame').forEach(function (mark) {
+  $$('.brand-mark, .mascot').forEach(function (mark) {
     mark.addEventListener('click', function () {
       mark.classList.remove('is-wiggle');
       void mark.offsetWidth;
       mark.classList.add('is-wiggle');
+    });
+    mark.addEventListener('animationend', function (event) {
+      if (event.animationName === 'wiggle') mark.classList.remove('is-wiggle');
     });
   });
 
